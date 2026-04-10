@@ -1,0 +1,98 @@
+/* ✅ GLOBAL */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  background-color: #f5f5f5;
+}
+
+/* ✅ NAVBAR */
+.navbar {
+  background-color: #333;
+  padding: 15px;
+}
+
+.nav-list {
+  list-style: none;
+  text-align: center;
+  padding: 0;
+}
+
+.nav-list li {
+  display: inline; /* ✅ inline navbar */
+  margin: 0 15px;
+}
+
+.nav-list a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-list a:hover {
+  color: #00bcd4;
+}
+
+/* ✅ SECTIONS */
+.section {
+  padding: 40px;
+  text-align: center;
+}
+
+/* ✅ HOME */
+.home {
+  background-color: #00bcd4;
+  color: white;
+}
+
+/* ✅ MEDIA */
+.media {
+  display: block;
+  margin: 20px auto;
+}
+
+/* ✅ LIST */
+.list {
+  list-style: square;
+}
+
+/* ✅ TABLE */
+.table {
+  margin: auto;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  border: 1px solid #333;
+  padding: 10px;
+}
+
+/* ✅ FORM */
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: auto;
+}
+
+.form input,
+.form textarea {
+  margin: 10px 0;
+  padding: 10px;
+}
+
+.form button {
+  background-color: #00bcd4;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* ✅ FOOTER */
+.footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
